@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://popcima.github.io/fixtura-blog/sitemap.xml
